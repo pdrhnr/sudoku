@@ -15,7 +15,7 @@ public class SudokuBoard {
         int[][] fullBoard = new int[9][9];
         fillBoard(fullBoard, 0, 0);
 
-        int clues = 30 + rand.nextInt(6); // 30–35 células preenchidas
+        int clues = 30 + rand.nextInt(6);
         for (int r = 0; r < 9; r++)
             for (int c = 0; c < 9; c++)
                 board[r][c] = new SudokuCell(0, false);
