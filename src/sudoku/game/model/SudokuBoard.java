@@ -108,7 +108,7 @@ public class SudokuBoard {
     }
 
     public boolean hasConflicts() {
-        // linhas
+        
         for (int r = 0; r < 9; r++) {
             boolean[] seen = new boolean[10];
             for (int c = 0; c < 9; c++) {
@@ -116,7 +116,7 @@ public class SudokuBoard {
                 if (v != 0) if (seen[v]) return true; else seen[v] = true;
             }
         }
-        // colunas
+        
         for (int c = 0; c < 9; c++) {
             boolean[] seen = new boolean[10];
             for (int r = 0; r < 9; r++) {
@@ -124,7 +124,7 @@ public class SudokuBoard {
                 if (v != 0) if (seen[v]) return true; else seen[v] = true;
             }
         }
-        // blocos 3x3
+        
         for (int br = 0; br < 9; br += 3)
             for (int bc = 0; bc < 9; bc += 3) {
                 boolean[] seen = new boolean[10];
